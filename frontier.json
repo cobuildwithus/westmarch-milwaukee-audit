@@ -1,0 +1,12 @@
+{
+  "slug": "milwaukee-audit",
+  "nodeId": "milwaukee-audit",
+  "title": "Milwaukee spending audit",
+  "shortLabel": "Milwaukee audit",
+  "question": "Where does Milwaukee's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-milwaukee-audit",
+  "benchmarkToolsSha": null
+}
